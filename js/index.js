@@ -1,4 +1,4 @@
-fetch('./header/Navbar.html')
+fetch('./header/navbar.html')
 .then(response => response.text())
 .then(html => {
     document.getElementById('navbar').innerHTML = html;

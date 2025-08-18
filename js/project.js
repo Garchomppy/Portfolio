@@ -8,7 +8,7 @@ const projectsData = [
     demo: "#"
   },
   {
-    img: "",
+    img: "../../images/Screenshot 2025-08-18 145556.png",
     tech: ["HTML", "CSS", "JAVASCRIPT"],
     title: "My Portfolio",
     desc: "Personal portfolio website",

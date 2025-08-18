@@ -1,0 +1,122 @@
+.container {
+  margin: 40px 0 10px 0;
+  animation: fadeInUp 1s ease forwards; /* hiệu ứng xuất hiện từ dưới lên */
+}
+
+.contacts {
+  font-weight: 600;
+  color: #fff;
+  transition: color 0.3s ease; /* đổi màu mượt khi hover */
+}
+.contacts:hover {
+  color: #c778dd;
+}
+
+.div {
+  color: #c778dd;
+  transition: transform 0.3s ease;
+}
+.div:hover {
+  transform: scale(1.2); /* hơi phóng to khi hover */
+}
+
+.parent {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  font-size: 32px;
+  font-weight: 600;
+  animation: fadeIn 1s ease forwards;
+}
+
+.who-am-i {
+  font-size: 16px;
+  color: #fff;
+  margin-top: 12px;
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.lefttitle {
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 500;
+  font-family: "Fira Code";
+  color: #abb2bf;
+  text-align: left;
+  display: inline-block;
+  width: 50%;
+  transition: color 0.3s ease;
+}
+.lefttitle:hover {
+  color: #c778dd;
+}
+
+.container1 {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 24px;
+  animation: fadeInUp 1s ease forwards;
+  animation-delay: 0.7s;
+}
+
+.righttitle {
+  width: 40%;
+  display: flex;
+  gap: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Fira Code";
+  color: #abb2bf;
+  text-align: left;
+}
+
+.righttitle-child {
+  display: flex;
+  flex-direction: column;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: left;
+  border: 1px solid #abb2bf;
+  box-sizing: border-box;
+  padding: 8px;
+  height: max-content;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+.righttitle-child:hover {
+  transform: translateY(-5px); /* nổi lên khi hover */
+  border-color: #c778dd;
+}
+
+.righttitle-child h4 {
+  color: #fff;
+  margin-bottom: 0;
+  transition: color 0.3s ease;
+}
+.righttitle-child h4:hover {
+  color: #c778dd;
+}
+
+/* 🔥 Animation keyframes */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

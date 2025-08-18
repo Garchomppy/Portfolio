@@ -3,14 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="initial-scale=1, width=device-width" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Fira Code:wght@400;500;600;700&display=swap"
-    />
   </head>
   <body>
     <div class="header">
-      <div class="logo-parent" id="frameContainer">
+      <a class="logo-parent" onclick="go('index.html')">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           height="24px"
@@ -23,24 +19,30 @@
           />
         </svg>
         <b class="elias">Garchommpy</b>
-      </div>
+      </a>
+
       <div class="header-link-parent">
-        <div class="header-link" id="headerLinkContainer">
+        <a class="header-link" onclick="go('index.html')">
           <div class="div">#</div>
           <div class="home">home</div>
-        </div>
-        <div class="header-link1">
+        </a>
+        <a class="header-link" onclick="go('html/project/project.html')">
           <div class="elias">#</div>
-          <div class="home1">works</div>
-        </div>
-        <div class="header-link1">
+          <div class="home1">projects</div>
+        </a>
+        <a class="header-link" onclick="go('html/about-me/aboutMe.html')">
           <div class="elias">#</div>
           <div class="home1">about-me</div>
-        </div>
-        <div class="header-link1">
+        </a>
+        <a class="header-link" onclick="go('html/cv/cv.html')">
+          <div class="elias">#</div>
+          <div class="home1">cV</div>
+        </a>
+        <a class="header-link" onclick="go('html/contact-us/contactUs.html')">
           <div class="elias">#</div>
           <div class="home1">contacts</div>
-        </div>
+        </a>
+
         <div class="language-switcher">
           <div class="en">EN</div>
           <svg
@@ -59,21 +61,6 @@
         </div>
       </div>
     </div>
-
-    <script>
-      var frameContainer = document.getElementById("frameContainer");
-      if (frameContainer) {
-        frameContainer.addEventListener("click", function (e) {
-          // Add your code here
-        });
-      }
-
-      var headerLinkContainer = document.getElementById("headerLinkContainer");
-      if (headerLinkContainer) {
-        headerLinkContainer.addEventListener("click", function (e) {
-          // Add your code here
-        });
-      }
-    </script>
   </body>
+  <script src="../js/index.js"></script>
 </html>

@@ -1,106 +1,149 @@
 .logo {
-  	width: 16px;
-  	position: relative;
-  	height: 16px;
+  width: 16px;
+  height: 16px;
+  transition: transform 0.3s ease;
 }
-.elias {
-  	position: relative;
-}
-.logo-parent {
-  	display: flex;
-  	flex-direction: row;
-  	align-items: center;
-  	justify-content: flex-start;
-  	gap: 8px;
-  	cursor: pointer;
-}
-.div {
-  	position: relative;
-  	font-weight: 500;
-}
-.home {
-  	position: relative;
-  	font-weight: 500;
-  	color: #fff;
-}
-.header-link {
-  	display: flex;
-  	flex-direction: row;
-  	align-items: flex-start;
-  	justify-content: flex-start;
-  	cursor: pointer;
-}
-.home1 {
-  	position: relative;
-  	color: #abb2bf;
-}
-.header-link1 {
-  	display: flex;
-  	flex-direction: row;
-  	align-items: flex-start;
-  	justify-content: flex-start;
-}
-.en {
-  	position: relative;
-  	font-weight: 600;
-  	z-index: 0;
-}
-.language-switcher-child {
-  	width: 10px;
-  	position: relative;
-  	height: 5px;
-  	z-index: 1;
-}
-.ru-parent {
-  	margin: 0 !important;
-  	position: absolute;
-  	top: 25px;
-  	left: 0px;
-  	background-color: #282c33;
-  	border: 1px solid #abb2bf;
-  	box-sizing: border-box;
-  	height: 1px;
-  	overflow: hidden;
-  	display: flex;
-  	flex-direction: column;
-  	align-items: flex-start;
-  	justify-content: flex-start;
-  	padding: 8px 8px 0px;
-  	gap: 8px;
-  	opacity: 0;
-  	z-index: 2;
-}
-.language-switcher {
-  	display: flex;
-  	flex-direction: row;
-  	align-items: center;
-  	justify-content: flex-start;
-  	position: relative;
-  	gap: 4px;
-  	color: #abb2bf;
-}
-.header-link-parent {
-  	display: flex;
-  	flex-direction: row;
-  	align-items: flex-start;
-  	justify-content: flex-start;
-  	gap: 32px;
-  	color: #c778dd;
-}
-.header {
-  	width: 100%;
-  	position: relative;
-  	background-color: #282c33;
-  	display: flex;
-  	flex-direction: row;
-  	align-items: flex-end;
-  	justify-content: space-between;
-  	padding: 32px 0px 8px;
-  	box-sizing: border-box;
-  	gap: 0px;
-  	text-align: left;
-  	font-size: 16px;
-  	color: #fff;
-  	font-family: 'Fira Code';
+.logo-parent:hover .logo {
+  transform: rotate(20deg) scale(1.2);
 }
 
+.elias {
+  color: #fafafa;
+  transition: color 0.3s ease;
+}
+.logo-parent:hover .elias {
+  color: #c778dd;
+}
+
+.div {
+  font-weight: 500;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+.div:hover {
+  transform: scale(1.1);
+  color: #c778dd;
+}
+
+.home {
+  font-weight: 500;
+  color: #fff;
+  transition: color 0.3s ease;
+}
+.header-link:hover .home {
+  color: #c778dd;
+}
+
+.header-link {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+.header-link:hover {
+  transform: translateY(-2px);
+}
+
+.home1 {
+  color: #abb2bf;
+  transition: color 0.3s ease;
+}
+.header-link:hover .home1 {
+  color: #fff;
+}
+
+.en {
+  font-weight: 600;
+  z-index: 0;
+  transition: color 0.3s ease;
+}
+.language-switcher:hover .en {
+  color: #c778dd;
+}
+
+.language-switcher-child {
+  width: 10px;
+  height: 5px;
+  z-index: 1;
+  transition: transform 0.3s ease;
+}
+.language-switcher:hover .language-switcher-child {
+  transform: rotate(180deg);
+}
+
+.ru-parent {
+  margin: 0 !important;
+  position: absolute;
+  top: 25px;
+  left: 0px;
+  background-color: #282c33;
+  border: 1px solid #abb2bf;
+  box-sizing: border-box;
+  height: auto;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 8px;
+  gap: 8px;
+  opacity: 0;
+  z-index: 2;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.language-switcher:hover .ru-parent {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.language-switcher {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  position: relative;
+  gap: 4px;
+  color: #abb2bf;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.language-switcher:hover {
+  color: #fff;
+}
+
+.header-link-parent {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 32px;
+  color: #c778dd;
+  animation: fadeInDown 1s ease forwards;
+}
+
+.header {
+  width: 100%;
+  background-color: #282c33;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 32px 0px 8px;
+  box-sizing: border-box;
+  gap: 0px;
+  text-align: left;
+  font-size: 16px;
+  color: #fff;
+  opacity: 0;
+  animation: fadeInDown 1s ease forwards;
+}
+
+/* 🔥 Keyframes */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -120,3 +120,75 @@
     transform: translateY(0);
   }
 }
+/* Tablet */
+@media (max-width: 1024px) {
+  .parent {
+    font-size: 28px;
+  }
+
+  .container1 {
+    flex-direction: column; /* xếp dọc thay vì ngang */
+    gap: 20px;
+  }
+
+  .lefttitle {
+    width: 100%; /* chiếm full chiều ngang */
+    text-align: center;
+  }
+
+  .righttitle {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .righttitle-child {
+    flex: 1 1 45%; /* chia đều trong 2 cột */
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .parent {
+    font-size: 24px;
+    text-align: center;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .who-am-i {
+    font-size: 14px;
+    line-height: 22px;
+    text-align: center;
+  }
+
+  .container1 {
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .lefttitle {
+    width: 100%;
+    font-size: 14px;
+    line-height: 22px;
+    text-align: center;
+  }
+
+  .righttitle {
+    width: 100%;
+    flex-direction: column; /* thành 1 cột */
+    align-items: center;
+    gap: 12px;
+  }
+
+  .righttitle-child {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+  }
+
+  .righttitle-child h4 {
+    font-size: 16px;
+  }
+}

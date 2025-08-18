@@ -98,3 +98,43 @@ p br {
     transform: translateY(0);
   }
 }
+
+@media (max-width: 768px) {
+  .banner-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .banner-section p {
+    width: 100%;
+  }
+
+  .banner-section img {
+    width: 80%;
+  }
+
+  .skills {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .banner-section {
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .banner-section img {
+    width: 100%;
+  }
+
+  .skills {
+    grid-template-columns: 1fr;
+  }
+
+  .block {
+    font-size: 14px;
+    padding: 6px;
+  }
+}

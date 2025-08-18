@@ -102,3 +102,58 @@ a {
     transform: translateY(0);
   }
 }
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .frame-div {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .media-parent {
+    font-size: 20px;
+  }
+
+  .footer {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .logo-parent {
+    justify-content: center;
+  }
+
+  .frame-div {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .media-parent {
+    align-items: center;
+    font-size: 18px;
+    gap: 10px;
+  }
+
+  .footer {
+    flex-direction: column;
+    font-size: 14px;
+    padding: 16px 0;
+    margin-top: 40px;
+    gap: 12px;
+  }
+
+  .elias {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .eliaselias-devml {
+    font-size: 13px;
+    text-align: center;
+  }
+}

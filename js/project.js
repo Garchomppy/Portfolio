@@ -11,6 +11,8 @@ function makeCardThumb(title, subtitle) {
   return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
 }
 
+const imgPrefix = window.location.pathname.includes("/html/") ? "../../" : "./";
+
 const projectsData = [
   {
     img: makeCardThumb("BrandHub", "Capstone · Microservices &amp; QA Automation"),
@@ -37,7 +39,7 @@ const projectsData = [
     github: "https://github.com/Inno-DanaTour"
   },
   {
-    img: "../../images/Screenshot 2025-08-18 142824.png",
+    img: imgPrefix + "images/Screenshot 2025-08-18 142824.png",
     tech: ["REACT", "NEXTJS", "TYPESCRIPT", "POSTGRESQL"],
     title: "Enigma-Recruitment",
     desc: "A recruitment platform connecting skilled candidates with manufacturing companies in Thailand, with job posting management, candidate matching filters, and application tracking.",
@@ -45,7 +47,7 @@ const projectsData = [
     github: "https://github.com/Garchomppy/enigma-recruitment"
   },
   {
-    img: "../../images/z6919137782190_90662e4706875a24daf6f1c7a45fe6c8.jpg",
+    img: imgPrefix + "images/z6919137782190_90662e4706875a24daf6f1c7a45fe6c8.jpg",
     tech: ["REACT", "CSS", "JAVASCRIPT", "JAVA SPRING BOOT"],
     title: "HOCHO",
     desc: "An educational website for children (Grades 1–9) offering online courses and interactive learning tools with parental supervision features.",

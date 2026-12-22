@@ -10,7 +10,7 @@
 
 .banner-section p {
   width: 50%;
-  text-align: justify;
+  text-align: left;
   line-height: 25px;
   transition: transform 0.3s ease, color 0.3s ease;
 }

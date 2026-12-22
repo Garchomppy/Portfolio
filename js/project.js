@@ -15,7 +15,7 @@ const imgPrefix = window.location.pathname.includes("/html/") ? "../../" : "./";
 
 const projectsData = [
   {
-    img: makeCardThumb("BrandHub", "Capstone · Microservices &amp; QA Automation"),
+    img: imgPrefix + "images/brandhub.png",
     tech: ["REACT", "TYPESCRIPT", "SPRING BOOT", "POSTGRESQL", "PLAYWRIGHT"],
     title: "BrandHub (Capstone Project)",
     desc: "Multi-channel marketing & publishing platform with 6-role RBAC, dual-approval workflows, OAuth 2.0, SePay VietQR webhook reconciliation, and 66 Playwright E2E + 651 JUnit/Vitest tests.",
@@ -31,7 +31,7 @@ const projectsData = [
     github: "https://github.com/Garchomppy/V-Try-FE"
   },
   {
-    img: makeCardThumb("Danatour", "Tour Booking · Spring Boot &amp; PostgreSQL"),
+    img: imgPrefix + "images/danatour.png",
     tech: ["JAVA SPRING BOOT", "POSTGRESQL", "JWT / RBAC", "POSTMAN"],
     title: "Danatour",
     desc: "Tour booking and management system featuring Java Spring Boot RESTful APIs, JWT authentication, RBAC, Postman API validation, and PostgreSQL query optimization.",

@@ -1,19 +1,19 @@
 const skillsData = [
   {
     title: "Languages",
-    items: ["TypeScript", "C", "Java", "JavaScript","C++"]
+    items: ["Java", "TypeScript", "JavaScript", "SQL"]
   },
   {
     title: "Frameworks",
-    items: ["React", "Next.js", "Java Spring Boot", "NodeJS","HTML","CSS"]
+    items: ["React", "Next.js", "Spring Boot", "Node.js", "HTML & CSS"]
   },
   {
-    title: "Tools",
-    items: ["Git", "Docker", "Figma", "VSCode"]
+    title: "Testing & QA",
+    items: ["Playwright", "Selenium", "JUnit", "Vitest", "Postman"]
   },
   {
-    title: "Databases",
-    items: ["SQL Sever", "PostgreSQL"]
+    title: "Tools & Databases",
+    items: ["Git & GitHub", "Docker", "PostgreSQL", "MongoDB", "SQL Server"]
   }
 ];
 

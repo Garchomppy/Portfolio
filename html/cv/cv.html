@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="initial-scale=1, width=device-width" />
-
+    <title>CV — Nguyen Chon Phuoc</title>
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Fira Code:wght@400;500;600;700&display=swap"
@@ -18,14 +18,77 @@
     <div class="container">
       <div class="parent">
         <div class="div">/</div>
-        <div class="contacts">CV</div>
+        <div class="contacts">cv</div>
       </div>
-      <div class="who-am-i">Mine CV</div>
+      <div class="who-am-i">My Resume / CV</div>
     </div>
 
-    <iframe src="/Portfolio/images/CV-NguyenChonPhuoc.pdf" width="100%" height="600px" style="border:none;""></iframe>
+    <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 20px 0;">
+      <button
+        id="btnSwe"
+        type="button"
+        onclick="switchCv('swe')"
+        style="border: 1px solid #c778dd; background: #c778dd; color: #fff; padding: 8px 16px; cursor: pointer; font-family: 'Fira Code', monospace; font-weight: 500;"
+      >
+        Software Engineer CV
+      </button>
+      <button
+        id="btnQa"
+        type="button"
+        onclick="switchCv('qa')"
+        style="border: 1px solid #abb2bf; background: transparent; color: #abb2bf; padding: 8px 16px; cursor: pointer; font-family: 'Fira Code', monospace; font-weight: 500;"
+      >
+        QA / SDET CV
+      </button>
+      <a
+        id="btnDownload"
+        href="../../images/CV-NguyenChonPhuoc.pdf"
+        download="NguyenChonPhuoc_SWE_CV.pdf"
+        style="border: 1px solid #c778dd; color: #c778dd; padding: 8px 16px; text-decoration: none; font-family: 'Fira Code', monospace; font-weight: 500; margin-left: auto;"
+      >
+        Download PDF
+      </a>
+    </div>
+
+    <iframe
+      id="cvFrame"
+      src="../../images/CV-NguyenChonPhuoc.pdf"
+      width="100%"
+      height="720px"
+      style="border: 1px solid #abb2bf; background: #fff;"
+      title="Nguyen Chon Phuoc CV"
+    ></iframe>
 
     <div id="footer"></div>
   </body>
   <script src="../../js/index.js"></script>
+  <script>
+    function switchCv(type) {
+      var frame = document.getElementById("cvFrame");
+      var dl = document.getElementById("btnDownload");
+      var swe = document.getElementById("btnSwe");
+      var qa = document.getElementById("btnQa");
+      if (type === "qa") {
+        frame.src = "../../images/CV-NguyenChonPhuoc-QA.pdf";
+        dl.href = "../../images/CV-NguyenChonPhuoc-QA.pdf";
+        dl.download = "NguyenChonPhuoc_QA_SDET_CV.pdf";
+        qa.style.background = "#c778dd";
+        qa.style.borderColor = "#c778dd";
+        qa.style.color = "#fff";
+        swe.style.background = "transparent";
+        swe.style.borderColor = "#abb2bf";
+        swe.style.color = "#abb2bf";
+      } else {
+        frame.src = "../../images/CV-NguyenChonPhuoc.pdf";
+        dl.href = "../../images/CV-NguyenChonPhuoc.pdf";
+        dl.download = "NguyenChonPhuoc_SWE_CV.pdf";
+        swe.style.background = "#c778dd";
+        swe.style.borderColor = "#c778dd";
+        swe.style.color = "#fff";
+        qa.style.background = "transparent";
+        qa.style.borderColor = "#abb2bf";
+        qa.style.color = "#abb2bf";
+      }
+    }
+  </script>
 </html>
